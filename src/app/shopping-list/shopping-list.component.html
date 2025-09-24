@@ -1,0 +1,14 @@
+<div class="row">
+    <div class="col-md-10">
+        <app-shopping-edit ></app-shopping-edit>
+        <hr>
+        <ul class="list-group">
+            <!-- in her we will loop on the list of the ingredients that found in shopping-list.component.ts -->
+            <a class="list-group-item" style="cursor: pointer;" *ngFor="let ingredient of ingredients" > 
+                {{ingredient.name}} - ({{ingredient.amount}}) 
+            </a>
+        </ul>
+    </div>
+</div>
+
+
